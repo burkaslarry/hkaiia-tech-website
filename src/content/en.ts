@@ -1,0 +1,338 @@
+import type { Dictionary } from "./zh";
+
+export const en: Dictionary = {
+  meta: {
+    siteName: "人工智能實踐協會",
+    siteNameEn: "AI Implementation Association",
+    shortName: "AIIA",
+    tagline: "AI, implemented",
+    description:
+      "The AI Implementation Association (AIIA) was founded by three co-founders. We provide AI consultation, IT automation and IT solutions, and build Tasko, an enterprise AI workflow governance platform.",
+    locale: "en",
+  },
+  nav: {
+    home: "Home",
+    services: "Services",
+    tasko: "Tasko",
+    about: "About",
+    contact: "Contact",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
+    switchTo: "繁體中文",
+    switchLabel: "Switch to Traditional Chinese",
+  },
+  footer: {
+    blurb: "We turn AI from a concept into workflows your company can actually run: training, automation, systems and our own product, end to end.",
+    navTitle: "Site",
+    contactTitle: "Contact",
+    location: "Hong Kong",
+    productNote: "Tasko is a product of the AI Implementation Association.",
+    rights: "All rights reserved.",
+  },
+  cta: {
+    title: "Want to know how much time AI could save your team?",
+    body: "Email us, tell us which recurring workflow takes the most time, and we will work out together which step is worth doing first.",
+    primary: "Email us",
+    secondary: "Explore Tasko",
+    mailSubject: "Enquiry: AI implementation",
+  },
+  home: {
+    hero: {
+      eyebrow: "Hong Kong · AI Implementation Association",
+      title: "AI, implemented",
+      subtitle: "Consultation, automation, systems and our own product, all built around your business workflows",
+      body: "We do not sell models. We turn AI into workflows your company can run: who may ask AI to do what, who signs off, what it costs, and how the work continues when someone leaves.",
+      proof: ["Three co-founders", "14 years in cloud and enterprise delivery", "18 years in B2B sales", "Enterprise automation training and rollout"],
+    },
+    why: {
+      eyebrow: "Why now",
+      title: "Companies do not lack a stronger model. They lack a governable layer for AI work",
+      body: "AI is already in daily work, but policy, training and records have not caught up. Without a policy, staff decide for themselves which data goes into which tool; when something goes wrong, the company cannot explain what the rule was at the time.",
+      stats: [
+        { value: "94%", label: "of organisations say staff already use AI at work" },
+        { value: "63%", label: "have no organisational AI usage policy" },
+        { value: "68%", label: "have arranged no AI training for staff" },
+        { value: "49%", label: "say staff have used unauthorised AI tools" },
+      ],
+      source:
+        "Source: HKIRC survey on workplace AI adoption and security in Hong Kong, April to May 2026, covering 806 organisations across industries and sizes. Figures are self-reported by respondents, not a census of Hong Kong businesses.",
+    },
+    services: {
+      eyebrow: "Services",
+      title: "From diagnosis to delivery, four lines with one goal",
+      body: "Every engagement serves the same purpose: getting AI genuinely used in your company, safely and in a way that survives staff turnover.",
+      taskoLabel: "Our product",
+      taskoTitle: "Tasko",
+      taskoBody: "An enterprise AI workflow governance platform: role-based authorisation, human review and versioned workflows, so know-how stays with the company rather than with individuals.",
+      taskoCta: "See Tasko",
+    },
+    threeR: {
+      eyebrow: "Tasko's 3R governance loop",
+      title: "Role → Review → Reuse",
+      body: "Three actions in one closed loop. That is our definition of AI implementation.",
+      items: [
+        {
+          key: "ROLE",
+          title: "Role layers",
+          body: "One guideline per role level, setting out which tools may be used, which data may be handled and which tasks must go to a manager. Access narrows by seniority and data sensitivity.",
+        },
+        {
+          key: "REVIEW",
+          title: "Human in the loop",
+          body: "Done is not the same as correct. Quotes, delivery commitments, personal data, payments and contracts are always drafted first and released only after review by a named person.",
+        },
+        {
+          key: "REUSE",
+          title: "Versioned workflows",
+          body: "Approved methods are written back into company workflows with their version, approver and applicable departments. A successor picks up the same workflow instead of starting over.",
+        },
+      ],
+    },
+    founders: {
+      eyebrow: "Co-founders",
+      title: "Three founders, one shared craft",
+      body: "Technical delivery, enterprise sales and process rollout are led directly by three full-time co-founders.",
+      more: "Meet the team",
+    },
+  },
+  services: {
+    metaTitle: "Services",
+    metaDescription: "AI consultation, IT automation and IT solutions: starting from operational pain points, designing workflows, implementing systems, training staff and verifying results.",
+    hero: {
+      eyebrow: "Services",
+      title: "Starting from operational pain, ending in workflows people use",
+      body: "We first ask which task takes the most time and is most error-prone, then decide whether AI is needed, which tool fits and who needs to review the output.",
+    },
+    items: [
+      {
+        id: "consultation",
+        number: "01",
+        title: "AI Consultation",
+        tagline: "Find the one step worth doing first",
+        body: "We interview management and frontline staff, map recurring workflows and data paths, and identify which work suits AI and which must stay with people. We do not build technology for its own sake.",
+        forWho: ["SMEs that want to use AI but do not know where to start", "Companies where staff use tools their own way with no policy", "Managers who need to explain risk and cost to the board"],
+        deliverables: ["Workflow and pain-point review", "Draft AI usage policy and role guidelines", "Prioritised workflow list with expected gains", "Tool selection and cost estimate"],
+      },
+      {
+        id: "automation",
+        number: "02",
+        title: "IT Automation",
+        tagline: "Hand repetitive admin work to the system",
+        body: "From quotations and customer enquiries to internal reports and handover documents, we automate high-frequency, standardisable workflows. The method stays in the workflow, not with the person.",
+        forWho: ["Teams repeating the same paperwork every week", "Companies that redo or correct quotes and replies", "Departments that have to re-learn the ropes after staff leave"],
+        deliverables: ["Reusable workflows and templates", "Review gates and return-reason categories", "Staff training and operating manual", "Before-and-after comparison of time and cost"],
+      },
+      {
+        id: "solution",
+        number: "03",
+        title: "IT Solutions",
+        tagline: "Take stalled systems to launch and real adoption",
+        body: "Cloud architecture and migration, CI/CD and automated testing, API integration and enterprise system delivery. Our specialty is finding the real bottleneck behind systems that were built but never used.",
+        forWho: ["Projects that are built but still not live", "Businesses that need to integrate WhatsApp, CRM or ERP", "Teams with slow releases and no testing or quality gates"],
+        deliverables: ["Architecture and deployment plan", "CI/CD and quality gates", "Integration and data migration", "Technical documentation and operations handover"],
+      },
+    ],
+    process: {
+      eyebrow: "How we work",
+      title: "Five steps, from interview to verification",
+      steps: [
+        { title: "Interview", body: "Talk to management and users; record the current state and baseline." },
+        { title: "Design", body: "Choose workflows, data scope, roles and review rules." },
+        { title: "Implement", body: "Build workflows, templates and systems; test on real work." },
+        { title: "Train", body: "Show staff when AI can be used and when to escalate to a person." },
+        { title: "Verify", body: "Re-measure time, cost and return rate using the same yardstick." },
+      ],
+    },
+  },
+  tasko: {
+    metaTitle: "Tasko — Enterprise AI workflow governance",
+    metaDescription: "Tasko is an enterprise AI workflow governance platform: role-based authorisation, human review and versioned workflows. Voice, knowledge base, scheduled tasks, Word quotations, tasks and calendar.",
+    hero: {
+      eyebrow: "Our product",
+      title: "Tasko",
+      subtitle: "Enterprise AI workflow governance",
+      body: "Tasko does not replace ChatGPT, Copilot or Notion. It connects to them: one workspace for which role may ask AI to do what, who signs off, what it costs and how work continues when someone leaves.",
+    },
+    features: {
+      eyebrow: "Available today",
+      title: "Six capabilities, already working in the personal edition",
+      items: [
+        { title: "Live browser voice", body: "Cantonese conversation with real-time transcription; look up the knowledge base and book meetings during a call. This is browser voice, not a phone line." },
+        { title: "Visual scheduled tasks", body: "See the schedule, status, last and next run, and edit, pause or run a task immediately." },
+        { title: "Knowledge base Q&A", body: "Upload company documents and notes; retrieval is scoped to the signed-in user and answers cite their sources." },
+        { title: "Word template quotations", body: "Fields are located in the customer's own Word template and replaced in place, so layout is preserved. The model fills content; it does not rebuild the template." },
+        { title: "Tasks and calendar", body: "Create tasks and book meetings from the conversation, with status and due dates in view." },
+        { title: "Conversation folders", body: "Organise conversations by topic so they are easy to find and resume." },
+      ],
+    },
+    threeR: {
+      eyebrow: "3R governance loop",
+      title: "Role → Review → Reuse",
+      body: "The core of Tasko is not chat. It is turning AI work into workflows that can be authorised, reviewed and reused.",
+      items: [
+        { key: "ROLE", title: "Role layers", body: "One guideline per role level: which tools may be used, which data may be handled and which tasks must go to a manager." },
+        { key: "REVIEW", title: "Human in the loop", body: "Quotes, delivery commitments, personal data, payments and contracts are drafted first and released only after review by a named person." },
+        { key: "REUSE", title: "Versioned workflows", body: "Approved methods are written back into company workflows with version and approver. Assets follow the role, not the person." },
+      ],
+    },
+    roles: {
+      eyebrow: "Role guidelines",
+      title: "One guideline per role level; high-risk tasks always need human review",
+      columns: ["Role", "What the guideline covers", "Reviewer"],
+      rows: [
+        ["Staff", "Tools available, data levels that may be handled, tasks that must go to a manager, no external commitments on their own", "Line manager"],
+        ["Manager", "Team workflows and templates, review standards, return-reason categories, amounts and external scope they may approve", "Department head"],
+        ["Department admin", "Department workflow versions, member access, knowledge base visibility, monthly usage cap", "Management"],
+        ["Management", "Company-wide instructions, prohibited data, model and external tool allowlist, data retention period", "Management meeting minutes"],
+      ],
+    },
+    handover: {
+      eyebrow: "Handover",
+      title: "What leaves with a departing employee is the know-how",
+      body: "When the method stays in the workflow, the successor does not start from scratch and the company does not redo the work.",
+      steps: [
+        { title: "Revoke", body: "HR marks the last working day; new tasks and external access stop immediately." },
+        { title: "Inventory", body: "List the workflows, knowledge, open tasks and documents awaiting review under that person." },
+        { title: "Assign", body: "The manager names a successor and transfers workflow ownership and file access." },
+        { title: "Verify", body: "The successor runs the same workflow once; the manager confirms and closes the handover." },
+      ],
+    },
+    pricing: {
+      eyebrow: "Plans",
+      title: "Priced by monthly conversations, with a cost ceiling",
+      body: "The quota caps the number of conversations, and the owner sets a monthly token cap per employee as a second ceiling. Use stops at the cap and resumes under the new quota after an upgrade.",
+      perMonth: "/month",
+      perWorkspace: "/workspace",
+      plans: [
+        { name: "Free", price: "HK$0", unit: "", quota: "30 conversations / month", features: ["3 accounts", "1 workflow"] },
+        { name: "Standard", price: "HK$50", unit: "/month", quota: "65 conversations / month", features: ["Department reports", "Two-level review"], featured: true },
+        { name: "Enterprise", price: "HK$200", unit: "/month", quota: "260 conversations / month", features: ["Custom review levels", "Audit export", "Single sign-on"] },
+      ],
+      addonsTitle: "Add-ons and one-off services",
+      addons: [
+        ["100 extra conversations", "HK$80"],
+        ["Extra department", "HK$100/month"],
+        ["Single sign-on (SSO) setup", "HK$3,000"],
+        ["Staff training", "HK$2,000/session"],
+      ],
+      note: "Plans and quotas are shown as currently configured; the latest terms apply.",
+    },
+    proof: {
+      eyebrow: "User feedback",
+      title: "Personal edition survey (N = 80)",
+      body: "80 responses from real users; satisfaction rate = respondents scoring 4 or 5 out of 80.",
+      stats: [
+        { value: "87.5%", label: "Satisfied overall (70 / 80)" },
+        { value: "90.0%", label: "Would use again (72 / 80)" },
+        { value: "83.8%", label: "Easy to get started (67 / 80)" },
+        { value: "81.3%", label: "Would recommend (65 / 80)" },
+      ],
+    },
+    faq: {
+      eyebrow: "FAQ",
+      title: "Being clear about the boundaries",
+      items: [
+        {
+          q: "Does Tasko train models on company data?",
+          a: "No. Company documents, skill files and memory enter only the context of the current conversation. Model weights are not updated, and chats are not automatically turned into training data.",
+        },
+        {
+          q: "Where is data stored?",
+          a: "The site is served over HTTPS and data is held in EU data centres with encrypted disks and backups. Models, voice and hosting are provided under each supplier's terms; Tasko is responsible for encryption in transit and at rest, account isolation and production key management.",
+        },
+        {
+          q: "Is the voice feature a phone call?",
+          a: "No. It is a live voice conversation in the browser (with Cantonese transcription), not a carrier phone line, and no external phone number is provided.",
+        },
+        {
+          q: "Does Tasko replace ChatGPT Business, Copilot or Notion AI?",
+          a: "No, it connects to them. Teams can keep using their existing tools for drafting and search; Tasko handles role-based authorisation, review chains, workflow versions and handover records.",
+        },
+        {
+          q: "Does Tasko monitor employees' private activity?",
+          a: "No. Accounts belong to the company and are for work only. The system takes no screenshots, reads no private conversations and does not use a single number as grounds for discipline. Review arrangements for work conversations are explained at invitation.",
+        },
+      ],
+    },
+  },
+  about: {
+    metaTitle: "About us",
+    metaDescription: "The AI Implementation Association (AIIA) was founded by Johnny Hong, Larry Lo and Jimmy Ho, and focuses on putting AI into practice.",
+    hero: {
+      eyebrow: "About us",
+      title: "AI Implementation Association",
+      subtitle: "人工智能實踐協會",
+      body: "We believe the value of AI lies not in how strong the model is, but in whether a company can turn it into workflows people can run. Founded by three co-founders combining enterprise consulting, cloud delivery and B2B sales experience.",
+    },
+    beliefs: {
+      eyebrow: "What we believe",
+      title: "Four principles",
+      items: [
+        { title: "Workflow first, tool second", body: "Find the step worth doing before choosing the technology." },
+        { title: "Done is not correct", body: "AI drafts, people judge; high-risk tasks always get reviewed." },
+        { title: "Know-how stays in the company", body: "Workflows, templates and knowledge follow the role, not the person." },
+        { title: "Privacy is part of the design", body: "Least privilege, notice and audit trails by default." },
+      ],
+    },
+    founders: {
+      eyebrow: "Co-founders",
+      title: "Three founders, each with a clear remit",
+      body: "Technical delivery, enterprise sales and process rollout are led directly by the founders.",
+      items: [
+        {
+          name: "Johnny Hong",
+          nameFull: "Johnny Hong Yau Leung",
+          role: "Co-founder · Enterprise automation rollout and productisation",
+          headline: "Background in enterprise consulting and IT/business training",
+          bio: "He is practised at spotting the work where AI can help from operational pain points, then turning tool usage into workflows that staff can understand and follow.",
+          highlights: [
+            "BBA, The Chinese University of Hong Kong",
+            "Has taught a range of automation and daily-workflow courses, including as an instructor on Qualifications Framework courses",
+            "Helps companies review operations and streamline admin work with IT automation",
+            "Teaching covers AI and machine learning, everyday workflow automation and business applications in the AI era",
+          ],
+          stats: [],
+        },
+        {
+          name: "Larry Lo",
+          nameFull: "Larry Lo Wai Lun",
+          role: "Co-founder · Product engineering and technical delivery",
+          headline: "14 years in cloud, mobile and enterprise delivery · Certified SAFe 6 Architect",
+          bio: "Since 2012 he has delivered cloud, mobile and enterprise systems for government, telecom and startups. His specialty is finding the real bottleneck in stalled projects and taking them to launch and real adoption.",
+          highlights: [
+            "Security cloud platform migration: rebuilt CI/CD and SonarQube quality gates, cutting deployment time by 40% and operating costs by 20%",
+            "Booking and membership platform launch: integrated WhatsApp Cloud API and Meta Business Suite, reducing a client's weekly admin work from 8 hours to 1.5 hours",
+            "Government EMSD system: restored a production blockchain server within 24 hours; delivered a testable four-role PWA prototype in 14 days",
+          ],
+          stats: [
+            { value: "14 yrs", label: "Cloud and enterprise delivery" },
+            { value: "−40%", label: "Deployment time after migration" },
+            { value: "−20%", label: "Operating cost over the same period" },
+          ],
+        },
+        {
+          name: "Jimmy Ho",
+          nameFull: "Jimmy Ho Kwok San",
+          role: "Co-founder · B2B market development and enterprise pilots",
+          headline: "18 years in B2B sales and team management",
+          bio: "He has worked in B2B sales, channel and enterprise account development since 2006. Starting in inside sales, he was promoted every year for five years and was formerly Key Account Assistant Manager at FUJIFILM BI.",
+          highlights: [
+            "FUJIFILM BI: promoted every year for five years, averaging over 110% of sales target",
+            "Built and led a six-person sales team",
+            "Enterprise account development, KPI and pipeline management (Salesforce), channel and partner development",
+          ],
+          stats: [
+            { value: "18 yrs", label: "B2B sales and account development" },
+            { value: "110%+", label: "Average sales target achievement" },
+            { value: "6", label: "People in the team he built and led" },
+          ],
+        },
+      ],
+    },
+    responsibility: {
+      eyebrow: "Social responsibility",
+      title: "Privacy, ethics and affordability",
+      body: "Privacy and ethics are not a compliance appendix; they are part of the product design. We plan to offer social enterprises and non-profits the Standard plan at half price (proof of status required), and to reserve pilot places for social enterprises, training providers and small service businesses.",
+    },
+  },
+};
