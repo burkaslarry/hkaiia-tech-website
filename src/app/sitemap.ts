@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { locales, siteUrl } from "@/lib/i18n";
 
-const paths = ["", "/services", "/tasko", "/about"];
+const paths = ["", "/about", "/solutions", "/industries", "/events", "/contact"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return locales.flatMap((locale) =>

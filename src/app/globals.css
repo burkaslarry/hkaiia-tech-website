@@ -92,3 +92,23 @@
     0 6px 12px -2px rgb(0 0 0 / 0.5),
     0 14px 28px -4px rgb(0 0 0 / 0.55);
 }
+
+.v2-site .topbar-inner { flex-wrap: wrap; }
+.v2-site .brand { min-width: 0; }
+.v2-site .brand img { flex-shrink: 0; }
+.v2-site .nav { order: 3; flex-basis: 100%; }
+.v2-site .lang { margin-left: auto; }
+.v2-site .nav a { display: inline-block; }
+.v2-site .lang a { display: inline-block; }
+.v2-site .hero h1 .mark { box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.v2-site footer.site { padding-bottom: 110px; }
+.v2-site .foot-col { min-width: 0; }
+@media (min-width: 1200px) {
+  .v2-site .topbar-inner { flex-wrap: nowrap; }
+  .v2-site .nav { order: 0; flex-basis: auto; }
+  .v2-site .nav a { padding-inline: 10px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .v2-site *, .v2-site *::before, .v2-site *::after { animation: none !important; transition: none !important; }
+}

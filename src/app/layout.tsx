@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { siteUrl } from "@/lib/i18n";
 
 import "./globals.css";
+import "./site-v2.css";
 
 const inter = Inter({
   subsets: ["latin"],
